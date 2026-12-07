@@ -72,10 +72,18 @@ This single-case result is separate from the holdout evaluation and does not est
 
 R, base R graphics and lpSolve, with course-provided aggregation functions.
 
-## Project Status
+## How to Run
 
-Documentation is being added first. The reviewed R script and supporting reproducibility instructions will follow.
+Place the course-modified dataset `ENB.txt` and the course helper script `AggWaFit718.R` in the same folder as `Energy-Consumption-Analysis.R`. Both course files must be obtained separately; they are not included in this repository.
 
+Open `Energy-Consumption-Analysis.R` in RStudio. Select **Session → Set Working Directory → To Source File Location**, then run these commands in the R console:
+
+```r
+install.packages("lpSolve")  # Run once if not already installed
+source("Energy-Consumption-Analysis.R")
+```
+
+The script writes `validation-results.csv` to the working directory. You can also [view the saved validation results](validation-results.csv) directly on GitHub.
 ## Acknowledgements
 
 Original dataset research: Candanedo, Feldheim and Deramaix (2017), “Data driven prediction models of energy use of appliances in a low-energy house.”
